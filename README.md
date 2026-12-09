@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="icon.png" alt="Elvenide's Freecam Toggle" width="128" height="128" />
+</p>
+
 # Elvenide's Freecam Toggle
 
 **Elvenide's Freecam Toggle** is a single-keybind cinematic freecam toggle for **Main Sequence** that switches Spectator Mode and Hide HUD on or off simultaneously, built with UE4SS Lua.
